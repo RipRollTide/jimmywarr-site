@@ -1,30 +1,196 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://www.jimmywarr.com/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/</loc></url>
-<url><loc>https://www.jimmywarr.com/about/</loc></url>
-<url><loc>https://www.jimmywarr.com/contact/</loc></url>
-<url><loc>https://www.jimmywarr.com/privacy/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/commercial/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/places/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/events/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/people/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/personal/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/events/aflac-kickoff-game-2026/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/commercial/southeastern-freight-lines/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/places/kitchen-and-great-room/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/events/night-moves-festival-2025/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/people/minh-quoc-tran/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/people/pensacola-beach-engagement/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/places/pensacola-residence/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/commercial/the-well/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/commercial/red-fish-blue-fish/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/people/croft-wedding/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/commercial/sealey-sauce-company/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/commercial/winsupply-pensacola/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/places/pensacola-beach-residence/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/places/pensacola-beach-house/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/commercial/pointe-south-ono-island/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/people/matthews-wedding/</loc></url>
-<url><loc>https://www.jimmywarr.com/work/events/night-moves-festival-2026/</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://jimmywarr.com/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc01103-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-entrance-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-great-room-living-fireplace-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-kick-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-laugh-pier-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-personal-red-rocks-sunrise-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/about/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/contact/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/work/commercial/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/work/events/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/work/people/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/work/personal/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/work/places/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/work/commercial/pointe-south-ono-island/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-pointe-south-storefront-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-pointe-south-lobby-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-pointe-south-conference-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-pointe-south-desk-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-pointe-south-brochures-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/commercial/red-fish-blue-fish/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-aerial-patio-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-aerial-water-tower-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-overhead-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-overhead-wide-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-patio-umbrellas-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-sign-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-hostess-stand-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-umbrella-table-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-red-fish-blue-fish-come-again-soon-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/commercial/sealey-sauce-company/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-lineup-six-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-lineup-four-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-original-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-blue-mango-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-roasted-peach-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-bourbon-barrel-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-ghosted-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-smokey-jalapeno-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-original-styled-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-blue-mango-styled-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-roasted-peach-styled-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-ghosted-styled-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-smokey-jalapeno-styled-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sealey-sauce-lineup-five-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/commercial/southeastern-freight-lines/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-exterior-wide-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-entrance-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-exterior-detail-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-lobby-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-lobby-map-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-open-office-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-dispatch-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-break-room-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-training-room-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-sefl-loading-dock-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/commercial/the-well/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-the-well-chef-bottle-shop-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-the-well-chef-portrait-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-the-well-menu-spread-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/commercial/winsupply-pensacola/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-winsupply-team-storefront-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-winsupply-team-counter-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-commercial-winsupply-team-close-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/events/aflac-kickoff-game-2026/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-pass-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-helmet-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-warmup-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-coin-toss-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-kick-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-dropback-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-touchdown-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-touchdown-celebration-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-mascot-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-aflac-kickoff-celebration-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/events/night-moves-festival-2025/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc01103-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc01003-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00582-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00708-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00906-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00748-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00748-bw-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00626-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00657-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00807-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00742-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc00629-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc01021-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc01064-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-dsc01399-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/events/night-moves-festival-2026/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-keys-grin-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-green-beanie-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-motion-blur-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-red-guitar-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-full-band-wide-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-les-paul-low-angle-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-glasses-guitar-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-events-night-moves-2026-crumar-hands-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/people/croft-wedding/</loc><lastmod>2026-12-07</lastmod>
+</url>
+<url><loc>https://jimmywarr.com/work/people/matthews-wedding/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-church-steps-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-getting-ready-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-shoes-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-aisle-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-vows-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-ceremony-wide-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-recessional-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-groomsmen-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-bridal-party-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-bride-and-bridesmaids-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-bell-tower-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-portrait-405-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-golden-hour-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-golden-hour-portrait-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-street-walk-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-matthews-wedding-palafox-house-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/people/minh-quoc-tran/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-minh-quoc-tran-chair-full-length-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-minh-quoc-tran-profile-cufflink-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-minh-quoc-tran-cufflink-look-up-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-minh-quoc-tran-headshot-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-minh-quoc-tran-seated-hands-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-minh-quoc-tran-seated-close-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-minh-quoc-tran-balcony-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/people/pensacola-beach-engagement/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-laugh-pier-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-proposal-wide-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-kneel-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-kneel-smile-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-ring-box-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-kids-watch-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-people-pensacola-beach-engagement-embrace-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/places/kitchen-and-great-room/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-great-room-kitchen-wide-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-great-room-kitchen-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-great-room-sink-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-great-room-living-fireplace-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-great-room-dining-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-great-room-living-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/places/pensacola-beach-house/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-house-bedroom-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-house-living-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-house-kitchen-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-house-bath-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-house-lamp-detail-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-house-deck-bar-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/places/pensacola-beach-residence/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-residence-gulf-front-aerial-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-residence-great-room-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-residence-fireplace-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-beach-residence-dining-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/work/places/pensacola-residence/</loc><lastmod>2026-12-07</lastmod>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-kitchen-island-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-kitchen-to-dining-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-refrigerator-wall-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-butler-sink-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-coffee-bar-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-stair-bar-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-wine-rack-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-glass-rinser-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-console-tulips-1200.jpg</image:loc></image:image>
+  <image:image><image:loc>https://jimmywarr.com/media/jimmy-warr-places-pensacola-residence-fireplace-room-1200.jpg</image:loc></image:image>
+</url>
+<url><loc>https://jimmywarr.com/privacy/</loc><lastmod>2026-12-07</lastmod>
+</url>
 </urlset>
