@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.jimmywarr.com/sitemap.xml
+
+Sitemap: https://jimmywarr.com/sitemap.xml
