@@ -338,3 +338,11 @@ textarea.fld { height: 160px; padding-top: 12px; resize: vertical; line-height: 
   .single figcaption .cap { font-size: 10px; }
   .frame .badge { left: 10px; bottom: 10px; }
 }
+
+/* Keep long portfolio labels clear of the thumbnail and arrow. */
+.irow-name { font-size: min(88px, 6.3vw); }
+@media (max-width: 1000px) { .irow-name { font-size: min(60px, 6.2vw); } }
+@media (max-width: 750px) {
+  .irow-name { font-size: min(32px, calc((100vw - 162px) / 7.5)); }
+  .filters { flex-wrap: wrap; gap: 14px 20px; padding-bottom: 6px; }
+}
