@@ -346,3 +346,7 @@ textarea.fld { height: 160px; padding-top: 12px; resize: vertical; line-height: 
   .irow-name { font-size: min(32px, calc((100vw - 162px) / 7.5)); }
   .filters { flex-wrap: wrap; gap: 14px 20px; padding-bottom: 6px; }
 }
+
+.project-note { max-width: 660px; margin: var(--s-l) var(--m) 0; }
+.project-note p { margin: 20px 0; line-height: 1.6; }
+.project-note nav { display: flex; flex-wrap: wrap; gap: 14px 24px; line-height: 1.5; }
